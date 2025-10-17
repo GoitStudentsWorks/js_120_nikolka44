@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/project-BooksyTeam4/",
+    "build": "vite build --base=/js_120_nikolka44/",
     "preview": "vite preview"
   },
   "devDependencies": {
