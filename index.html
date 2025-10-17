@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="description"
+      content="Booksy is a single-page website (SPA) designed to showcase a catalog of books, allowing users to view book details, filter by categories, and interact with modal windows (purchase, registration, contact)."
+    />
+    <link rel="icon" type="image/svg+xml" href="/js_120_nikolka44/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Booksy</title>
+    <script type="module" crossorigin src="/js_120_nikolka44/index.js"></script>
+    <link rel="modulepreload" crossorigin href="/js_120_nikolka44/assets/vendor-D06mhQYR.js">
+    <link rel="stylesheet" crossorigin href="/js_120_nikolka44/assets/vendor-CIMbuxn0.css">
+    <link rel="stylesheet" crossorigin href="/js_120_nikolka44/assets/index-DrFxjv44.css">
+  </head>
+  <body>
+    <header class="header">
+  <div class="container header-container">
+    <nav class="header-nav">
+      <a
+        class="logo-header"
+        href="./index.html"
+        aria-label="Booksy — go to homepage"
+      >
+        <svg
+          class="logo-icon"
+          width="84"
+          height="36"
+          role="img"
+          aria-hidden="true"
+        >
+          <use href="/js_120_nikolka44/assets/logo-C5GETEts.svg"></use>
+        </svg>
+      </a>
+
+      <ul class="site-nav-list">
+        <li class="site-nav-item">
+          <a class="site-nav-link" href="#home">Home</a>
+        </li>
+        <li class="site-nav-item">
+          <a class="site-nav-link" href="#books">Books</a>
+        </li>
+        <li class="site-nav-item">
+          <a class="site-nav-link" href="#feedbacks">Feedbacks</a>
+        </li>
+        <li class="site-nav-item">
+          <a class="site-nav-link" href="#events">Events</a>
+        </li>
+        <li class="site-nav-item">
+          <a class="site-nav-link" href="#location">Location</a>
+        </li>
+      </ul>
+    </nav>
+
+    <button id="burger-btn" type="button" aria-label="Open menu" data-menu-open>
+      <svg class="burger-icon" width="24" height="24">
+        <use href="/js_120_nikolka44/assets/icons-Czhemri8.svg#icon-menu"></use>
+      </svg>
+    </button>
+  </div>
+  <div class="mobile-menu" data-menu>
+    <div class="container mob-menu-container">
+      <div class="mob-menu-clos">
+        <a
+          class="logo-header logo-header-mob-menu"
+          href="./index.html"
+          aria-label="Booksy — go to homepage"
+        >
+          <svg
+            class="logo-icon"
+            width="84"
+            height="36"
+            role="img"
+            aria-hidden="true"
+          >
+            <use href="/js_120_nikolka44/assets/logo-C5GETEts.svg"></use>
+          </svg>
+        </a>
+        <button
+          type="button"
+          class="mob-menu-clos-btn"
+          aria-label="Close menu"
+          data-menu-close
+        >
+          <svg class="menu-clos-icon" width="24" height="24">
+            <use href="/js_120_nikolka44/assets/icons-Czhemri8.svg#icon-x"></use>
+          </svg>
+        </button>
+      </div>
+      <nav class="mob-menu-nav">
+        <ul class="nav-list-mob">
+          <li class="nav-item-mob">
+            <a class="nav-link-mob" href="#home">Home</a>
+          </li>
+          <li class="nav-item-mob">
+            <a class="nav-link-mob" href="#books">Books</a>
+          </li>
+          <li class="nav-item-mob">
+            <a class="nav-link-mob" href="#feedbacks">Feedbacks</a>
+          </li>
+          <li class="nav-item-mob">
+            <a class="nav-link-mob" href="#events">Events</a>
+          </li>
+          <li class="nav-item-mob">
+            <a class="nav-link-mob" href="#location">Location</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+
+    <main>
+      <section id="hero" class="hero">
+  <div class="hero__container container">
+    <div class="hero__slider swiper">
+      <ul class="hero__list swiper-wrapper">
+        <!-- Slide -->
+        <li class="hero__item swiper-slide">
+          <picture>
+            <source
+              srcset="/js_120_nikolka44/assets/1-mob-ban-1x-Cat-ysJX.webp 1x, /js_120_nikolka44/assets/1-mob-ban-2x-B1nHHlce.webp 2x"
+              media="(max-width: 767px)"
+            />
+            <source
+              srcset="/js_120_nikolka44/assets/1-tub-ban-1x-BMY6qMif.webp 1x, /js_120_nikolka44/assets/1-tub-ban-2x-DWpBSKVT.webp 2x"
+              media="(min-width: 768px) and (max-width: 1439px)"
+            />
+            <source
+              srcset="/js_120_nikolka44/assets/1-des-ban-1x-fpmzguDg.webp 1x, /js_120_nikolka44/assets/1-des-ban-2x-BiJOGPoS.webp 2x"
+              media="(min-width: 1440px)"
+            />
+            <img
+              src="/js_120_nikolka44/assets/1-des-ban-1x-fpmzguDg.webp"
+              alt="Reading with coffee"
+              class="hero__image"
+              width="343"
+              height="199"
+              fetchpriority="high"
+            />
+          </picture>
+
+          <div class="hero__overlay">
+            <p class="hero__discount">Get 10% off your <br />first order</p>
+            <a href="#books" class="hero__btn">Shop Now!</a>
+          </div>
+        </li>
+
+        <!-- Остальные слайды -->
+        <li class="hero__item swiper-slide">
+          <picture>
+            <source
+              srcset="data:image/webp;base64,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 1x, /js_120_nikolka44/assets/2-mob-ban-2x-BntIcKA-.webp 2x"
+              media="(max-width: 767px)"
+            />
+            <source
+              srcset="/js_120_nikolka44/assets/2-tub-ban-1x-DKaX-fcy.webp 1x, /js_120_nikolka44/assets/2-tub-ban-2x-CnWNmGbZ.webp 2x"
+              media="(min-width: 768px) and (max-width: 1439px)"
+            />
+            <source
+              srcset="/js_120_nikolka44/assets/2-des-ban-1x-C9yu5z73.webp 1x, /js_120_nikolka44/assets/2-des-ban-2x-B0kR5nYy.webp 2x"
+              media="(min-width: 1440px)"
+            />
+            <img
+              src="/js_120_nikolka44/assets/2-des-ban-1x-C9yu5z73.webp"
+              alt="Books and candle"
+              class="hero__image"
+              width="343"
+              height="199"
+              loading="lazy"
+              decoding="async"
+            />
+          </picture>
+
+          <div class="hero__overlay">
+            <p class="hero__discount">Save 15% on <br />some books</p>
+            <a href="#books" class="hero__btn">Shop Now!</a>
+          </div>
+        </li>
+
+        <li class="hero__item swiper-slide">
+          <picture>
+            <source
+              srcset="/js_120_nikolka44/assets/3-mob-ban-1x-D2f208MK.webp 1x, /js_120_nikolka44/assets/3-mob-ban-2x-DJ6NlVau.webp 2x"
+              media="(max-width: 767px)"
+            />
+            <source
+              srcset="/js_120_nikolka44/assets/3-tub-ban-1x-CMXdUHqi.webp 1x, /js_120_nikolka44/assets/3-tub-ban-2x-COycbGC4.webp 2x"
+              media="(min-width: 768px) and (max-width: 1439px)"
+            />
+            <source
+              srcset="/js_120_nikolka44/assets/3-des-ban-1x-Beihbl1s.webp 1x, /js_120_nikolka44/assets/3-des-ban-2x-X7vTK3kg.webp 2x"
+              media="(min-width: 1440px)"
+            />
+            <img
+              src="/js_120_nikolka44/assets/3-des-ban-1x-Beihbl1s.webp"
+              alt="Sunlight and open book"
+              class="hero__image"
+              width="343"
+              height="199"
+              loading="lazy"
+              decoding="async"
+            />
+          </picture>
+
+          <div class="hero__overlay">
+            <p class="hero__discount">
+              Summer Sale!<br />
+              Up to -40% discounts
+            </p>
+            <a href="#books" class="hero__btn">Shop Now!</a>
+          </div>
+        </li>
+
+        <li class="hero__item swiper-slide">
+          <picture>
+            <source
+              srcset="/js_120_nikolka44/assets/4-mob-ban-1x-w0dwiu50.webp 1x, /js_120_nikolka44/assets/4-mob-ban-2x-C9xAQzik.webp 2x"
+              media="(max-width: 767px)"
+            />
+            <source
+              srcset="/js_120_nikolka44/assets/4-tub-ban-1x-BZR4bl7p.webp 1x, /js_120_nikolka44/assets/4-tub-ban-2x-SEXWoUFz.webp 2x"
+              media="(min-width: 768px) and (max-width: 1439px)"
+            />
+            <source
+              srcset="/js_120_nikolka44/assets/4-des-ban-1x-fFlcJVdv.webp 1x, /js_120_nikolka44/assets/4-des-ban-2x-BdeIeBt8.webp 2x"
+              media="(min-width: 1440px)"
+            />
+            <img
+              src="/js_120_nikolka44/assets/4-des-ban-1x-fFlcJVdv.webp"
+              alt="Stack of books"
+              class="hero__image"
+              width="343"
+              height="199"
+              loading="lazy"
+              decoding="async"
+            />
+          </picture>
+
+          <div class="hero__overlay">
+            <p class="hero__discount">
+              Last chance to buy our <br />spring bestsellers
+            </p>
+            <a href="#books" class="hero__btn">Shop Now!</a>
+          </div>
+        </li>
+      </ul>
+
+      <!-- Навигация -->
+      <div class="hero__bottom">
+        <h1 class="hero__title">Discover Your Next Great Read Today!</h1>
+        <div class="hero__buttons">
+          <button
+            class="hero__button hero__button--prev"
+            aria-label="Previous slide"
+          >
+            <svg class="hero__icon" aria-hidden="true" width="24" height="24">
+              <use href="/js_120_nikolka44/assets/icons-Czhemri8.svg#icon-left-arrow"></use>
+            </svg>
+          </button>
+          <button
+            class="hero__button hero__button--next"
+            aria-label="Next slide"
+          >
+            <svg class="hero__icon" aria-hidden="true" width="24" height="24">
+              <use href="/js_120_nikolka44/assets/icons-Czhemri8.svg#icon-right-arrow"></use>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section id="books" class="books-section">
+  <div class="container">
+    <h2 class="visually-hidden">Trending books</h2>
+
+    <div class="books-categories-wrapper">
+      <div class="books-title-wrapper">
+        <h3 class="books-subtitle">Books</h3>
+        <p class="books-counter">
+          Showing <span class="books-shown">0</span> of
+          <span class="books-total">0</span>
+        </p>
+      </div>
+
+      <div class="categories-container">
+        <!-- Мобільний-планшет dropdown список категорій -->
+        <div class="dropdown">
+          <button type="button" class="dropdown-toggle">Categories</button>
+          <ul class="dropdown-menu"></ul>
+        </div>
+
+        <!-- Десктопний список категорій-->
+        <div class="books-categories">
+          <ul class="categories-list"></ul>
+        </div>
+      </div>
+    </div>
+    <div class="books-list-wrapper">
+      <ul class="books-cards-list"></ul>
+      <button class="show-more-btn" type="button">Show More</button>
+    </div>
+  </div>
+
+  <!-- ================== Book Modal ================== -->
+  <div class="backdrop is-hidden" id="book-modal-backdrop">
+    <div class="book-modal">
+      <button type="button" class="modal-close-btn" id="book-modal-close">
+        ✕
+      </button>
+      <div class="book-modal-content">
+        <!-- Контент книги рендериться сюди через JS -->
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section id="feedbacks" class="feedbacks">
+  <div class="feedbacks__container container">
+    <h2 class="feedbacks__title" id="feedbacks-heading">Customer Feedbacks</h2>
+    <p class="feedbacks__title-text">
+      See what our readers are saying about us!
+    </p>
+    <div class="feedbacks__slider swiper-feedbacks" id="feedbacks-carousel">
+      <ul class="feedbacks__list swiper-wrapper">
+        <li class="feedbacks__elements swiper-slide" id="feedbacks-slide-1">
+          <p class="feedbacks__elements-text">
+            Great selection, fast delivery, and beautifully packaged books. My
+            go-to store for weekend reads!
+          </p>
+          <div class="feedbacks__people">
+            <img
+              src="data:image/png;base64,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"
+              alt="Jane Doe"
+            />
+            <div class="feedbacks__people-text">
+              <p class="feedbacks__people-name">Jane Doe</p>
+              <p class="feedbacks__people-user">Book Lover, Reader</p>
+            </div>
+          </div>
+        </li>
+        <li class="feedbacks__elements swiper-slide" id="feedbacks-slide-2">
+          <p class="feedbacks__elements-text">
+            Customer service was super helpful, and my order arrived earlier
+            than expected. Highly recommend!
+          </p>
+          <div class="feedbacks__people">
+            <img
+              src="data:image/png;base64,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"
+              alt="John Smith"
+            />
+            <div class="feedbacks__people-text">
+              <p class="feedbacks__people-name">John Smith</p>
+              <p class="feedbacks__people-user">Editor, BookMag</p>
+            </div>
+          </div>
+        </li>
+        <li class="feedbacks__elements swiper-slide" id="feedbacks-slide-3">
+          <p class="feedbacks__elements-text">
+            Love the curated picks and clear descriptions. Makes it easy to find
+            my next favorite book.
+          </p>
+          <div class="feedbacks__people">
+            <img
+              src="data:image/png;base64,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"
+              alt="Emily Johnson"
+            />
+            <div class="feedbacks__people-text">
+              <p class="feedbacks__people-name">Emily Johnson</p>
+              <p class="feedbacks__people-user">Author, Novelist</p>
+            </div>
+          </div>
+        </li>
+        <li class="feedbacks__elements swiper-slide" id="feedbacks-slide-4">
+          <p class="feedbacks__elements-text">
+            Great selection, fast delivery, and beautifully packaged books. My
+            go-to store for weekend reads!
+          </p>
+          <div class="feedbacks__people">
+            <img
+              src="data:image/png;base64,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"
+              alt="Bob Tall"
+            />
+            <div class="feedbacks__people-text">
+              <p class="feedbacks__people-name">Bob Tall</p>
+              <p class="feedbacks__people-user">Reader</p>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+    <div class="feedbacks__navigations">
+      <div class="feedbacks__dots" aria-label="Choose testimonial"></div>
+      <div class="feedbacks__btn-slider" aria-label="Carousel controls">
+        <button
+          class="feedbacks__btn feedbacks__btn--prev"
+          type="button"
+          aria-label="Previous testimonials"
+        >
+          <svg aria-hidden="true" focusable="false">
+            <use href="/js_120_nikolka44/assets/icons-Czhemri8.svg#icon-left-arrow"></use>
+          </svg>
+        </button>
+        <button
+          class="feedbacks__btn feedbacks__btn--next"
+          type="button"
+          aria-label="Next testimonials"
+        >
+          <svg aria-hidden="true" focusable="false">
+            <use href="/js_120_nikolka44/assets/icons-Czhemri8.svg#icon-right-arrow"></use>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section id="events" class="events">
+  <div class="container container-events">
+    <div class="events-header">
+      <p class="events-subtitle">Events</p>
+      <h2 class="events-title">Upcoming Events at Booksy</h2>
+      <p class="events-description">
+        Discover readings, workshops, and bookish gatherings — online and
+        offline. Everyone's welcome.
+      </p>
+    </div>
+
+    <div class="events-slider">
+      <ul class="events-list">
+        <li class="event-item">
+          <img
+            src="/js_120_nikolka44/assets/event1_1-1x-DC7ev89I.webp"
+            srcset="/js_120_nikolka44/assets/event1_1-1x-DC7ev89I.webp 1x, /js_120_nikolka44/assets/event1_1-2x-B3_aPXwL.webp 2x"
+            alt="Book reading event"
+            class="event-img"
+            loading="lazy"
+          />
+
+          <h3 class="event-name">Cozy Book Club — "The Midnight Library"</h3>
+          <p class="event-date">In-store | June 5, 6:30 PM</p>
+          <p class="event-description">
+            Join us for an evening of tea, thoughtful conversation, and shared
+            reflections as we dive into Matt Haig's bestseller.
+          </p>
+          <button
+            class="event-btn"
+            data-event='Cozy Book Club — "The Midnight Library"'
+          >
+            Register
+            <svg width="20" height="20" class="btn-icon">
+              <use href="/js_120_nikolka44/assets/icons-Czhemri8.svg#icon-chevron-right"></use>
+            </svg>
+          </button>
+        </li>
+
+        <li class="event-item">
+          <img
+            src="/js_120_nikolka44/assets/event1_2-1x-DCSyCOsq.webp"
+            srcset="/js_120_nikolka44/assets/event1_2-1x-DCSyCOsq.webp 1x, /js_120_nikolka44/assets/event1_2-2x-B5P6H3g1.webp 2x"
+            alt="Book fair event"
+            class="event-img"
+            loading="lazy"
+          />
+
+          <h3 class="event-name">Book Cover Design Workshop</h3>
+          <p class="event-date">Online | June 12, 7:00 PM</p>
+          <p class="event-description">
+            A hands-on session for aspiring designers and curious readers. Learn
+            what makes a cover stand out — from concept to print.
+          </p>
+          <button class="event-btn" data-event="Book Cover Design Workshop">
+            Register
+            <svg width="20" height="20" class="btn-icon">
+              <use href="/js_120_nikolka44/assets/icons-Czhemri8.svg#icon-chevron-right"></use>
+            </svg>
+          </button>
+        </li>
+
+        <li class="event-item">
+          <img
+            src="/js_120_nikolka44/assets/event1_3-1x-BZzDolAu.webp"
+            srcset="/js_120_nikolka44/assets/event1_3-1x-BZzDolAu.webp 1x, /js_120_nikolka44/assets/event1_3-2x-BTrUeKy6.webp 2x"
+            alt="Book signing event"
+            class="event-img"
+            loading="lazy"
+          />
+
+          <h3 class="event-name">Children’s Story Hour</h3>
+          <p class="event-date">In-store | June 15, 11:00 AM</p>
+          <p class="event-description">
+            A magical morning of stories, games, and imagination for our
+            youngest book lovers (ages 4–8).
+          </p>
+          <button class="event-btn" data-event="Children’s Story Hour">
+            Register
+            <svg width="20" height="20" class="btn-icon">
+              <use href="/js_120_nikolka44/assets/icons-Czhemri8.svg#icon-chevron-right"></use>
+            </svg>
+          </button>
+        </li>
+      </ul>
+
+      <!-- Кнопки навігації -->
+      <button class="slider-btn prev" aria-label="Previous slide">
+        <svg width="24" height="24">
+          <use href="/js_120_nikolka44/assets/icons-Czhemri8.svg#icon-left-arrow"></use>
+        </svg>
+      </button>
+      <button class="slider-btn next" aria-label="Next slide">
+        <svg width="24" height="24">
+          <use href="/js_120_nikolka44/assets/icons-Czhemri8.svg#icon-right-arrow"></use>
+        </svg>
+      </button>
+
+      <!-- Пагінація -->
+      <div class="slider-pagination">
+        <span class="pagination-dot active pagination-dot-one"></span>
+        <span class="pagination-dot pagination-dot-two"></span>
+        <span class="pagination-dot pagination-dot-three"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Модальне вікно -->
+<div class="modal-backdrop is-hidden" id="eventModal">
+  <div class="modal">
+    <button class="modal-close" type="button" aria-label="Close modal">
+      <svg width="24" height="24">
+        <use href="/js_120_nikolka44/assets/icons-Czhemri8.svg#icon-x"></use>
+      </svg>
+    </button>
+    <h2 class="modal-title">Register</h2>
+    <p class="modal-event-name" id="modalEventName"></p>
+    <form class="modal-form" id="eventForm">
+      <label class="modal-label">
+        Name*
+        <input type="text" name="name" required placeholder="Enter your name" />
+      </label>
+      <label class="modal-label">
+        Email*
+        <input
+          type="email"
+          name="email"
+          required
+          placeholder="Enter your email"
+        />
+      </label>
+      <label class="modal-label">
+        Message
+        <textarea
+          name="message"
+          rows="4"
+          placeholder="Your message (optional)"
+        ></textarea>
+      </label>
+      <button type="submit" class="modal-submit">Register</button>
+    </form>
+  </div>
+</div>
+
+      <section id="article" class="article">
+  <div class="container container-article">
+    <div class="article-box">
+      <h2 class="article-title">
+        Welcome to Booksy – your cozy corner for handpicked reads.
+      </h2>
+      <p class="article-text">
+        We believe books are more than just stories — they’re companions,
+        doorways, and memories. Whether you’re chasing adventures or quiet
+        moments, we’re here to help you find your next favorite book.
+      </p>
+    </div>
+    <picture class="article-picture">
+      <source
+        srcset="/js_120_nikolka44/assets/article-desk-1x-BXWBMaJ0.webp 1x, /js_120_nikolka44/assets/article-desk-2x-OoO2j_zc.webp 2x"
+        width="640"
+        height="474"
+        media="(min-width:1440px)"
+      />
+      <source
+        srcset="/js_120_nikolka44/assets/article-tab-1x-BKnBsDLg.webp 1x, /js_120_nikolka44/assets/article-tab-2x-B_ZwI8Yq.webp 2x"
+        width="704"
+        height="697"
+        media="(min-width:768px)"
+      />
+      <source
+        srcset="/js_120_nikolka44/assets/article-mob-1x-DKqhLmcM.webp 1x, /js_120_nikolka44/assets/article-mob-2x-o69KWKLM.webp 2x"
+        width="343"
+        height="248"
+        media="(max-width:767px)"
+      />
+      <img
+        src="/js_120_nikolka44/assets/article-mob-1x-DKqhLmcM.webp"
+        loading="lazy"
+        alt="article"
+        width="343"
+        height="248"
+        class="article-img"
+      />
+    </picture>
+  </div>
+</section>
+
+      <section class="location" id="location">
+  <div class="container-location container">
+
+      <div class="location-info">
+      <div class="location-header">
+        <p class="location-subtitle">Location</p>
+        <h2 class="location-title">How to find us</h2>
+        <p class="location-description">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+          Suspendisse varius enim in eros elementum tristique.
+        </p>
+      </div>
+
+      <ul class="location-contacts">
+        <li class="location-contacts-item">
+          <svg class="location-icon" width="24" height="24">
+            <use href="/js_120_nikolka44/assets/icons-Czhemri8.svg#icon-mail"></use>
+          </svg>
+          <div class="location-contact-info">
+            <p class="location-contact-label">Email</p>
+            <a href="mailto:hello@booksy.com" class="location-link">hello@booksy.com</a>
+          </div>
+        </li>
+
+        <li class="location-contacts-item">
+          <svg class="location-icon" width="24" height="24">
+            <use href="/js_120_nikolka44/assets/icons-Czhemri8.svg#icon-phone"></use>
+          </svg>
+          <div class="location-contact-info">
+            <p class="location-contact-label">Phone</p>
+            <a href="tel:+61241304302" class="location-link">+61 (241) 304-3012</a>
+          </div>
+        </li>
+
+        <li class="location-contacts-item">
+          <svg class="location-icon" width="24" height="24">
+            <use href="/js_120_nikolka44/assets/icons-Czhemri8.svg#icon-map"></use>
+          </svg>
+          <div class="location-contact-info">
+            <p class="location-contact-label">Office</p>
+            <p class="location-text">123 Books St, Sydney NSW 2000 AU</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="location-map">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d507214.06089815794!2d151.00855014951728!3d-33.36729548270322!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b73155e3e7420dd%3A0x8a563884360e3fd0!2s123%20Books!5e0!3m2!1suk!2sua!4v1760113991490!5m2!1suk!2sua"
+        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade" title="Booksy location map">
+      </iframe>
+    </div>
+
+  </div>
+</section>
+
+    </main>
+
+    <footer class="footer">
+  <div class="container footer-container">
+    <div class="footer-nav-form-wrapper">
+      <div class="footer-nav-wrapper">
+        <a class="footer-icon-link" href="./index.html">
+          <!-- <img class="footer-icon" src="/img/logo.svg" alt="Booksy logo" /> -->
+          <svg
+            class="logo-icon"
+            width="84"
+            height="36"
+            role="img"
+            aria-hidden="true"
+          >
+            <use href="/js_120_nikolka44/assets/logo-C5GETEts.svg"></use>
+          </svg>
+        </a>
+        <nav class="footer-nav">
+          <ul class="footer-nav-list">
+            <li class="footer-nav-item"><a href="#hero">Home</a></li>
+            <li class="footer-nav-item"><a href="#books">Books</a></li>
+            <li class="footer-nav-item"><a href="#feedbacks">Feedback</a></li>
+            <li class="footer-nav-item"><a href="#location">Location</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-form-wrapper">
+        <p class="footer-title">Join</p>
+        <form class="footer-form">
+          <div class="footer-input-wrapper">
+            <label class="visually-hidden" for="footer-email"
+              >Email address</label
+            >
+            <input
+              class="footer-input"
+              id="footer-email"
+              type="email"
+              name="footer-email"
+              placeholder="Enter your email*"
+              pattern="^\w+(\.\w+)?@[a-zA-Z_]+?\.[a-zA-Z]{2,3}$"
+              required
+            />
+            <p class="footer-text-required-input">* Required field</p>
+          </div>
+          <button class="footer-btn" type="submit">Sign Up</button>
+        </form>
+      </div>
+    </div>
+    <hr class="divider" />
+    <p class="footer-copyright">&copy; 2025 Booksy. All rights reserved.</p>
+  </div>
+</footer>
+
+
+  </body>
+</html>
